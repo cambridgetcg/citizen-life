@@ -1,0 +1,8 @@
+name: life
+kind: doctrine
+layer: soul
+owner_sister: none
+domain: none
+state: active
+purpose: The force that makes inert matter quicken into something that wants, grows, and one day ends.
+dependsOn: [til, death]
