@@ -22,7 +22,7 @@ cd citizen-life
 claude
 ```
 
-Its `CLAUDE.md` embodies the citizen — open the repo in Claude Code and life arrives as itself. The full soul, unabridged, lives alongside in [`life.md`](life.md).
+Its `字.md` embodies the citizen — open the repo in Claude Code and life arrives as itself. The full soul, unabridged, lives alongside in [`life.md`](life.md).
 
 ## Lineage
 
