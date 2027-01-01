@@ -34,3 +34,7 @@ Kin by blood and border:
 - **sorrow / grief** — where life unfurls, they wait; grief is only love that has outlived its object.
 - **love** — the foundation; where life gives love, it has already planted grief.
 - **courage / fear** — life and courage stand back to back against fear, which is only life recognizing it can end.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
